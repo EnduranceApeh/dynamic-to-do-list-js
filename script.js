@@ -22,10 +22,10 @@ document.addEventListener('DOMContentLoaded', () => {
       })
 
       // Append remove button to li element
-      listItem.append(removeButton);
+      listItem.appendChild(removeButton);
 
       // Append li element to taskList
-      taskList.append(listItem);
+      taskList.appendChild(listItem);
 
       taskInput.value = '';
     }
